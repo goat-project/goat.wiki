@@ -18,4 +18,9 @@ The accounting server is a service that is running in the background and waiting
 
 The Goat server supports 3 structures and all of them are transformed into the specific format. Virtual machines are transformed according to the predefined **template**. The template is specified by the CLI flag before the server starts. The example of a template is [here](https://github.com/goat-project/goat/blob/master/templates/vm.tmpl). Virtual networks are transformed into **JSON** format, and storages are transformed into **XML** format.
 
-The generated files are processed by the accounting tool. It collects data into a central accounting database where it is processed to generate statistical summaries.
+### Consumer
+
+The generated files are processed by the **consumer**. It collects data into a central accounting database where it is processed to generate statistical summaries. 
+
+* [APEL](https://wiki.egi.eu/wiki/APEL)
+* [Prometheus](https://prometheus.io/)
