@@ -1,5 +1,7 @@
 The whole accounting system is responsible for fetching accounting data and exporting them to the required format. 
 
+![goat-diagram](https://github.com/goat-project/goat/blob/master/img/goat-diagram.png)
+
 The accounting system is divided into 2 components:
 * Client
 * Server
