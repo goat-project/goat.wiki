@@ -1,6 +1,10 @@
 The whole accounting system is responsible for fetching accounting data and exporting them to the required format. 
 
-![goat-diagram](https://github.com/goat-project/goat/blob/master/img/goat-diagram.png)
+<picture>
+  <source alt="goat-diagram" media="(prefers-color-scheme: dark)" srcset="https://github.com/goat-project/goat/blob/master/img/goat-diagram.png">
+  <source alt="goat-diagram" media="(prefers-color-scheme: light)" srcset="https://github.com/goat-project/goat/blob/master/img/goat-diagram.png">
+</picture>
+
 
 The accounting system is divided into 2 components:
 * Client
