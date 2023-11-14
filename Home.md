@@ -3,6 +3,7 @@ The whole accounting system is responsible for fetching accounting data and expo
 <picture>
   <source alt="goat-diagram" media="(prefers-color-scheme: dark)" srcset="https://github.com/goat-project/goat/blob/master/img/goat-diagram.png">
   <source alt="goat-diagram" media="(prefers-color-scheme: light)" srcset="https://github.com/goat-project/goat/blob/master/img/goat-diagram.png">
+<img alt="goat-diagram" src="https://github.com/goat-project/goat/blob/master/img/goat-diagram.png">
 </picture>
 
 
